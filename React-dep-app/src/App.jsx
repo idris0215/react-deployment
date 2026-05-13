@@ -5,7 +5,7 @@ export default function App() {
   let [mydata,setMydata] = useState([]);
   
   useEffect(()=>{ 
-    axios.get('')
+    axios.get('http://localhost:4002/products')
     .then((response)=>{
       setMydata(response.data);
     })
